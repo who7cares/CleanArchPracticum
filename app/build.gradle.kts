@@ -53,4 +53,7 @@ dependencies {
     implementation (libs.androidx.lifecycle.livedata.ktx)
     implementation (libs.androidx.lifecycle.viewmodel.ktx)
     implementation (libs.androidx.activity.ktx)
+
+    implementation("io.insert-koin:koin-android:3.5.0")
+
 }
